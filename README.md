@@ -6,7 +6,9 @@ A two-wave, 113-agent adversarial mathematics workflow: 8 Putnam problems proved
 (panel-verified), 8 open Erdős conjectures surveyed, 3 deep dives. Fable conducted;
 Opus solved and verified; Sonnet curated and typeset.
 
-[![Open the live page](https://img.shields.io/badge/read-the%20compendium-2b3a55?style=for-the-badge)](https://az9713.github.io/proof-foundry/)
+[![The Proof Foundry — click to open the live compendium](docs/preview.jpg)](https://az9713.github.io/proof-foundry/)
+
+*↑ Click the screenshot to open the live compendium.*
 
 ## Contents
 
